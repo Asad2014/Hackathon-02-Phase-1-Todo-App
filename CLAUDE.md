@@ -208,3 +208,10 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- Python 3.13+ + None (standard library only) (001-phase1-cli-todo)
+- In-memory only (list of task objects) (001-phase1-cli-todo)
+
+## Recent Changes
+- 001-phase1-cli-todo: Added Python 3.13+ + None (standard library only)
